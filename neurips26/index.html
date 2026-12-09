@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeurIPS 2026 Atlanta — All Events Summary · Dec 9–13</title>
+<!-- ?v= on assets: bump it on each deploy so phones never mix a new page with cached old JS/CSS (Pages caches 10 min) -->
+<link rel="stylesheet" href="assets/summary.css?v=20261209d">
+</head>
+<body>
+<header><div class="hin">
+  <div class="htop">
+  <h1><a class="back" href="../index.html" title="back to all conference planners">‹ Conferences</a> NeurIPS 2026 · Atlanta · All Events <span class="sub">Dec 9–13, 2026 · Georgia World Congress Center · posters in Hall C1, talks in Hall C3 · EST</span></h1>
+<div id="searchbox">
+  <input id="q" type="search" placeholder="search title, author, topic, room, board…">
+  <span id="qcount"></span>
+  <button id="qprev" title="previous match (Shift+Enter)">‹</button>
+  <button id="qnext" title="next match (Enter)">›</button>
+  <button id="menutog" title="show / hide the menu (tabs, filters, favorites)">☰</button>
+</div>
+  <div class="stats" id="stats"></div>
+  <div class="favbar">
+    <button id="favmode" class="fbtn schedonly">✎ Edit</button><button id="favonly" class="fbtn schedonly">★ Favorites (0)</button><button id="favexp" class="fbtn" title="download favorites as a JSON file">⤓ Export</button><button id="favimp" class="fbtn" title="load favorites from an exported JSON file (merges with current)">⤒ Import</button><a class="fbtn pull" href="https://github.com/Abaka-Skills/conf/actions/workflows/pull-official-neurips26.yml" target="_blank" rel="noopener" title="re-scrape the official site and update this page's data (runs a GitHub Action; the site can't be fetched from the browser directly)">⟳ Pull from official</a>
+    <input id="favfile" type="file" accept=".json,application/json" hidden></div>
+  </div>
+  <div class="controls">
+    <div class="seg schedonly"><button id="vtl" class="on">Timeline</button><button id="vlist">List</button></div>
+  </div>
+  <div class="controls schedonly">
+    <div class="grp"><span class="lbl">Day</span><span class="seg" id="daybtns"></span></div>
+    <div class="grp"><span class="lbl">Program</span><span class="seg"><button id="clearty" class="on">All programs</button></span><span class="sub" id="tysel"></span></div>
+    <div class="grp"><span class="lbl">Venue</span><span class="seg" id="venuebtns"></span></div>
+  </div>
+  <div class="controls picksrow">
+    <div class="grp"><span class="lbl">Picks</span><button id="pickmode" class="pick" title="show only the hand-picked top picks (combines with the selected topics)">✦ Top picks only</button><button id="minemode" class="pick mine" title="show only our own posters">◆ Our posters</button>
+      <span class="topics" id="topicbtns"></span><button id="pickclear" class="topic" title="clear the picks filter">✕ clear</button></div>
+  </div>
+</div></header>
+<div class="wrap" id="sched">
+  <h2 id="mxhdr" class="fold"><span class="caret">▾</span> Program × Day overview <span class="sub">(checkbox shows/hides that program's events · click title to fold)</span></h2>
+  <div class="matrix" id="mxbox"><table class="mx" id="mx"></table></div>
+  <h2 id="agendahdr">Agenda</h2>
+  <div id="agenda"></div>
+</div>
+<div id="tip"></div>
+<footer id="site-footer" data-source-url="https://neurips.cc/virtual/2026/loc/atlanta/calendar" data-source-label="neurips.cc"></footer>
+<script src="../assets/footer.js?v=20261209d"></script>
+<script src="assets/data.js?v=20261209d"></script>
+<script src="assets/picks.js?v=20261209d"></script>
+<script src="assets/app.js?v=20261209d"></script>
+</body></html>

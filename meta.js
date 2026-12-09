@@ -23,5 +23,16 @@ window.CONFERENCES = [
   "official": "https://www.corl.org/",
   "schedule": "corl26/",
   "cover": "assets/covers/corl26.jpg"
+ },
+ {
+  "id": "neurips26",
+  "title": "NeurIPS 2026 · Atlanta",
+  "subtitle": "Conference on Neural Information Processing Systems, Atlanta site — papers, orals, talks, tutorials and workshops, with picks for robotics and world models",
+  "start": "2026-12-09",
+  "end": "2026-12-13",
+  "location": "Georgia World Congress Center · Atlanta, GA, USA",
+  "official": "https://neurips.cc/Conferences/2026",
+  "schedule": "neurips26/",
+  "cover": "assets/covers/neurips26.jpg"
  }
 ];

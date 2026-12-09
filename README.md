@@ -25,6 +25,7 @@ opening `index.html` straight from disk.
 | `index.html`, `meta.js` | The front page and the list of conferences it shows |
 | `siggraph26/` | The SIGGRAPH 2026 planner (one folder per conference) |
 | `corl26/` | The CoRL 2026 planner, plus an Exhibition tab with the booth map |
+| `neurips26/` | The NeurIPS 2026 planner (Atlanta site), with picks for robotics and world models |
 | `*/tools/pull_official.mjs` | Script that fetches the latest schedule for that planner |
 | `.github/workflows/` | A "Pull from official" button in the Actions tab |
 
