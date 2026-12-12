@@ -397,7 +397,7 @@ function buildTimeline(){
       og.appendChild(lbl);
       const isSoc=u=>u.one&&u.one.ty==='Socials (external)';
       const soc=ongoing.filter(isSoc), open=socOpen.has(d);
-      const shown=ongFold?[]:ongoing.filter(u=>!isSoc(u)||open);
+      const shown=ongFold?ongoing.filter(u=>u.one&&u.one.top):ongoing.filter(u=>!isSoc(u)||open);
       if(soc.length&&!ongFold){   // fold toggle for the day's external socials
         const t=document.createElement('a');t.href='#';t.className='ong fold';t.style.background=clr('Socials (external)');
         if(soc.some(u=>FAV.has(fkey(u.one))))t.classList.add('faved');

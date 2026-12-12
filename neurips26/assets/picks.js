@@ -23,6 +23,7 @@ const TOPICS = [
 const TOP_PICKS = [
  // talks and workshops
  'Invited Talk · Ayanna Howard', 'Physical World Model',
+ 'Workshop on Towards Test-Time Continual Learning Agents', 'World Models for High-Stakes Health',
  // Wed am · Poster Session 1
  "Who Moved the Robot? Humanoid Datasets Remem", "The Missing Pieces of Action Chunking:", "Counterfactual Debugging the World Model Tra", "DynaTokens:",
  // Wed pm · Poster Session 2
